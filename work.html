@@ -28,13 +28,13 @@
   <meta name="twitter:description" content="Projects built by Shakeel Ramdhiansing with the technologies used and links to the live sites.">
   <meta name="twitter:image" content="https://shwek07.github.io/img/og-image.png">
 
-  <meta name="theme-color" content="#e9ece6" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0e1411" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#F7F6F2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#101010" media="(prefers-color-scheme: dark)">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,500..700&family=Geist:wght@400;500&family=Geist+Mono:wght@400&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@600;700&display=swap">
   <link rel="stylesheet" href="css/main.css">
 
   <!-- Runs before the first paint: theme, and whether motion is armed. -->
@@ -43,33 +43,27 @@
 </head>
 <body>
   <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
-  <div class="atmos" aria-hidden="true"></div>
 
   <header class="hdr" data-header>
     <div class="wrap hdr__in">
-      <a class="brand" href="index.html"><span class="brand__dot" aria-hidden="true"></span>Shakeel <span class="brand__rest">Ramdhiansing</span></a>
+      <a class="brand" href="index.html" aria-label="shakeel. Home">shakeel.</a>
       <nav class="nav" aria-label="Main navigation" data-i18n-aria-label="nav.aria">
         <ul class="nav__list">
-            <li><a class="nav__link mono" href="index.html" data-spy-link="home"><span class="nav__num">01</span><span data-i18n="nav.home">Home</span></a></li>
-            <li><a class="nav__link mono" href="work.html" data-spy-link="work" aria-current="page"><span class="nav__num">02</span><span data-i18n="nav.work">Work</span></a></li>
-            <li><a class="nav__link mono" href="about.html" data-spy-link="about"><span class="nav__num">03</span><span data-i18n="nav.about">About</span></a></li>
-            <li><a class="nav__link mono" href="contact.html" data-spy-link="contact"><span class="nav__num">04</span><span data-i18n="nav.contact">Contact</span></a></li>
+          <li><a class="nav__link" href="work.html" aria-current="page"><span data-i18n="nav.work">Work</span></a></li>
+          <li><a class="nav__link" href="about.html"><span data-i18n="nav.about">About</span></a></li>
+          <li><a class="nav__link" href="contact.html"><span data-i18n="nav.contact">Contact</span></a></li>
         </ul>
       </nav>
       <div class="hdr__tools">
-        <p class="status mono"><span class="status__dot" aria-hidden="true"></span><span data-i18n="hero.available">Open to an internship</span></p>
-        <div class="lang lang--header" role="group" aria-label="Language" data-i18n-aria-label="lang.aria">
-          <button class="lang__btn" type="button" data-lang="en" aria-pressed="true">EN</button>
-          <span class="lang__sep" aria-hidden="true">/</span>
-          <button class="lang__btn" type="button" data-lang="nl" aria-pressed="false">NL</button>
+        <div class="lang" role="group" aria-label="Language" data-i18n-aria-label="lang.aria">
+          <button class="lang__btn" type="button" data-lang="en" aria-pressed="true">EN</button><span class="lang__sep" aria-hidden="true">/</span><button class="lang__btn" type="button" data-lang="nl" aria-pressed="false">NL</button>
         </div>
-        <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch to dark theme">
-          <svg class="theme-toggle__moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 13.3A8.5 8.5 0 1 1 10.7 3.5a7 7 0 0 0 9.8 9.8Z"/></svg>
-          <svg class="theme-toggle__sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M18.4 5.6 17 7M7 17l-1.4 1.4"/></svg>
+        <button class="theme-switch" type="button" data-theme-toggle aria-label="Switch to dark theme">
+          <span class="theme-switch__label" data-theme-label aria-hidden="true">Light</span>
+          <span class="theme-switch__track" aria-hidden="true"><span class="theme-switch__knob"></span></span>
         </button>
-        <button class="icon-btn nav__toggle" type="button" data-menu-open aria-expanded="false" aria-controls="menu" aria-label="Open menu" data-i18n-aria-label="nav.menu.open">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 9h16M4 15h10"/></svg>
-        </button>
+        <a class="btn btn--sm hdr__cta" data-magnetic href="contact.html"><span data-i18n="cta.talk">Let’s talk</span><span class="arr" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3.5 10.5l7-7M4.5 3.5h6v6"/></svg><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3.5 10.5l7-7M4.5 3.5h6v6"/></svg></span></a>
+        <button class="menu-btn" type="button" data-menu-open aria-expanded="false" aria-controls="menu" aria-label="Open menu" data-i18n-aria-label="nav.menu.open"><span class="menu-btn__lines" aria-hidden="true"></span></button>
       </div>
     </div>
   </header>
@@ -77,28 +71,26 @@
   <div class="menu" id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu" data-i18n-aria-label="nav.menu.aria" hidden>
     <div class="menu__inner wrap">
       <div class="menu__head">
-        <span class="brand"><span class="brand__dot" aria-hidden="true"></span>Shakeel</span>
-        <button class="icon-btn" type="button" data-menu-close aria-label="Close menu" data-i18n-aria-label="nav.menu.close">
+        <a class="brand" href="index.html">shakeel.</a>
+        <button class="menu__close" type="button" data-menu-close aria-label="Close menu" data-i18n-aria-label="nav.menu.close">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
         </button>
       </div>
       <nav aria-label="Menu" data-i18n-aria-label="nav.menu.aria">
         <ul class="menu__list">
-          <li><a class="menu__link" href="index.html"><span class="mono">01</span><span data-i18n="nav.home">Home</span></a></li>
-          <li><a class="menu__link" href="work.html" aria-current="page"><span class="mono">02</span><span data-i18n="nav.work">Work</span></a></li>
-          <li><a class="menu__link" href="about.html"><span class="mono">03</span><span data-i18n="nav.about">About</span></a></li>
-          <li><a class="menu__link" href="contact.html"><span class="mono">04</span><span data-i18n="nav.contact">Contact</span></a></li>
+          <li><a class="menu__link" href="index.html"><span data-i18n="nav.home">Home</span><small>01</small></a></li>
+          <li><a class="menu__link" href="work.html" aria-current="page"><span data-i18n="nav.work">Work</span><small>02</small></a></li>
+          <li><a class="menu__link" href="about.html"><span data-i18n="nav.about">About</span><small>03</small></a></li>
+          <li><a class="menu__link" href="contact.html"><span data-i18n="nav.contact">Contact</span><small>04</small></a></li>
         </ul>
       </nav>
       <div class="menu__foot">
-        <div class="lang " role="group" aria-label="Language" data-i18n-aria-label="lang.aria">
-          <button class="lang__btn" type="button" data-lang="en" aria-pressed="true">EN</button>
-          <span class="lang__sep" aria-hidden="true">/</span>
-          <button class="lang__btn" type="button" data-lang="nl" aria-pressed="false">NL</button>
+        <div class="lang" role="group" aria-label="Language" data-i18n-aria-label="lang.aria">
+          <button class="lang__btn" type="button" data-lang="en" aria-pressed="true">EN</button><span class="lang__sep" aria-hidden="true">/</span><button class="lang__btn" type="button" data-lang="nl" aria-pressed="false">NL</button>
         </div>
-        <ul class="menu__social mono">
-          <li><a class="link" href="https://github.com/Shwek07" target="_blank" rel="noopener">GitHub</a></li>
+        <ul class="menu__social">
           <li><a class="link" href="mailto:shakeelramdhiansing@gmail.com" data-i18n="footer.email">Email</a></li>
+          <li><a class="link" href="https://github.com/Shwek07" target="_blank" rel="noopener">GitHub</a></li>
           <li><a class="link" href="https://wa.me/5978685952" target="_blank" rel="noopener">WhatsApp</a></li>
         </ul>
       </div>
@@ -106,86 +98,162 @@
   </div>
 
   <main id="main" tabindex="-1">
-    <header class="page-hero">
-      <div class="wrap grid page-hero__grid">
-        <p class="label mono"><span class="label__num">(01)</span><span data-i18n="work.eyebrow">Work</span></p>
-        <h1 class="page-hero__title" data-split data-i18n="work.title">Projects</h1>
-        <p class="lead" data-i18n="work.lead" data-reveal>Four projects I built during my studies and in my own time. All of them are live, so you can click through them yourself.</p>
-      </div>
-    </header>
-
-    <section class="section" style="padding-top:0" aria-labelledby="index-title">
+    <section class="phead" aria-labelledby="page-title">
       <div class="wrap">
-        <h2 class="sr-only" id="index-title" data-i18n="work.title">Projects</h2>
-        <ol class="index" data-index>
-          <li class="index__row" data-reveal data-preview="0">
-            <a class="index__link" href="https://autobot-unasat.vercel.app/" target="_blank" rel="noopener">
-              <span class="index__top"><span class="index__num mono">01</span><span class="index__name">AutoBot</span></span>
-              <span class="index__kind" data-i18n="proj.autobot.kind">Car parts, matched to your car.</span>
-              <span class="index__desc" data-i18n="proj.autobot.desc">A car parts platform where you first select your car and then only see the parts that actually fit it. There is a chatbot that helps you search, you can log in with your Google account and you can reserve the parts you find instead of ordering straight away.</span>
-              <span class="index__meta mono"><span class="index__tags">Next.js / React / Google OAuth / Vercel</span><span class="index__go"><span data-i18n="proj.live">Live site</span> <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></span></span>
-              <span class="index__thumb"><img src="img/projects/autobot-900.webp" alt="" width="900" height="435" loading="lazy" decoding="async"></span>
-            </a>
-          </li>
-          <li class="index__row" data-reveal data-preview="1">
-            <a class="index__link" href="https://sranankapper.vercel.app/" target="_blank" rel="noopener">
-              <span class="index__top"><span class="index__num mono">02</span><span class="index__name">Sranan Kapper</span></span>
-              <span class="index__kind" data-i18n="proj.sranankapper.kind">Book a barber without calling first.</span>
-              <span class="index__desc" data-i18n="proj.sranankapper.desc">A booking platform for barbershops where customers can find the shops that are listed, browse the services they offer, pick a time and book an appointment without having to call first.</span>
-              <span class="index__meta mono"><span class="index__tags">Vercel</span><span class="index__go"><span data-i18n="proj.live">Live site</span> <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></span></span>
-              <span class="index__thumb"><img src="img/projects/sranangkapper-900.webp" alt="" width="900" height="429" loading="lazy" decoding="async"></span>
-            </a>
-            <!-- TODO Shakeel: add the technologies you actually used to this list. -->
-          </li>
-          <li class="index__row" data-reveal data-preview="2">
-            <a class="index__link" href="https://597-sharpedge-visuals.vercel.app/" target="_blank" rel="noopener">
-              <span class="index__top"><span class="index__num mono">03</span><span class="index__name">SharpEdge Visuals</span></span>
-              <span class="index__kind" data-i18n="proj.sharpedge.kind">A photography studio, carried by design.</span>
-              <span class="index__desc" data-i18n="proj.sharpedge.desc">A website for a photography business, with an overview of what is offered and a booking flow for a shoot. This one leaned the most on the design side: the layout and the photography had to carry it.</span>
-              <span class="index__meta mono"><span class="index__tags">Vercel</span><span class="index__go"><span data-i18n="proj.live">Live site</span> <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></span></span>
-              <span class="index__thumb"><img src="img/projects/sharpedge-900.webp" alt="" width="900" height="430" loading="lazy" decoding="async"></span>
-            </a>
-            <!-- TODO Shakeel: add the technologies you actually used to this list. -->
-          </li>
-          <li class="index__row" data-reveal data-preview="3">
-            <a class="index__link" href="https://bookinsteps.vercel.app/" target="_blank" rel="noopener">
-              <span class="index__top"><span class="index__num mono">04</span><span class="index__name">BookInSteps</span></span>
-              <span class="index__kind" data-i18n="proj.bookinsteps.kind">A booking in four steps, not five phone calls.</span>
-              <span class="index__desc" data-i18n="proj.bookinsteps.desc">A booking system for barbers, salons and other service businesses. Customers book online at any time of day: they choose a service, a date and a time, add their details and they are booked. The business manages all of its appointments in one place.</span>
-              <span class="index__meta mono"><span class="index__tags">Vercel</span><span class="index__go"><span data-i18n="proj.live">Live site</span> <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg></span></span>
-              <span class="index__thumb"><img src="img/projects/bookinsteps-900.webp" alt="" width="900" height="438" loading="lazy" decoding="async"></span>
-            </a>
-            <!-- TODO Shakeel: add the technologies you actually used to this list. -->
-          </li>
-        </ol>
-      </div>
-      <div class="preview" aria-hidden="true" data-preview-box><img src="img/projects/autobot-900.webp" alt="" width="900" height="435" loading="lazy" decoding="async"><img src="img/projects/sranangkapper-900.webp" alt="" width="900" height="429" loading="lazy" decoding="async"><img src="img/projects/sharpedge-900.webp" alt="" width="900" height="430" loading="lazy" decoding="async"><img src="img/projects/bookinsteps-900.webp" alt="" width="900" height="438" loading="lazy" decoding="async"></div>
-    </section>
-
-    <section class="section" style="padding-top:0" aria-labelledby="next-title">
-      <div class="wrap grid next">
-        <h2 class="label mono" id="next-title"><span class="label__num">(02)</span><span data-i18n="work.next.title">Next</span></h2>
-        <div class="prose" data-reveal>
-          <p data-i18n-html="work.next.text">I keep adding to this page as I finish new things. If you want to know what I am working on at the moment, the <a class="link link--accent" href="index.html">home page</a> has a short overview, or you can just <a class="link link--accent" href="contact.html">get in touch</a>.</p>
+        <div class="hero__meta eyebrow">
+          <p data-i18n="work.eyebrow">Work</p>
+          <p><span data-i18n="home.facts.based">Based in</span> <span data-i18n="home.facts.basedValue">Suriname</span></p>
+        </div>
+        <h1 class="phead__title" id="page-title" data-closer><span class="line"><span data-i18n="work.title">Projects</span></span></h1>
+        <div class="phead__row" data-reveal>
+          <p class="phead__lead" data-i18n="work.lead">Four projects I built during my studies and in my own time. All of them are live, so you can click through them yourself.</p>
         </div>
       </div>
     </section>
+
+    <section class="section" aria-labelledby="index-title">
+      <div class="wrap">
+        <div class="shead">
+          <div>
+            <p class="label"><span>01 / </span><span data-i18n="home.work.title">Selected work</span></p>
+            <h2 class="h2" id="index-title" data-i18n="home.work.heading3">Work that makes an impact.</h2>
+          </div>
+        </div>
+        <div class="projects">
+          <article class="proj" data-reveal>
+            <a class="proj__link" href="https://autobot-unasat.vercel.app/" target="_blank" rel="noopener" aria-labelledby="p-autobot">
+              <div class="proj__media"><img src="img/projects/autobot.webp" srcset="img/projects/autobot-900.webp 900w, img/projects/autobot.webp 1600w" sizes="(min-width: 48rem) 48vw, 100vw" alt="Screenshot of the AutoBot website" width="1600" height="774" loading="lazy" decoding="async"></div>
+              <div class="proj__info">
+                <span class="proj__num">01</span>
+                <div>
+                  <p class="proj__cat" data-i18n="proj.autobot.cat">Automotive / Platform</p>
+                  <h3 class="proj__name" id="p-autobot">AutoBot</h3>
+                  <p class="proj__kind" data-i18n="proj.autobot.kind">Car parts, matched to your car.</p>
+                </div>
+                <span class="proj__arrow lift"><span class="arr" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3.5 10.5l7-7M4.5 3.5h6v6"/></svg><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3.5 10.5l7-7M4.5 3.5h6v6"/></svg></span></span>
+              </div>
+            </a>
+            <div class="proj__more">
+              <p data-i18n="proj.autobot.desc">A car parts platform where you first select your car and then only see the parts that actually fit it. There is a chatbot that helps you search, you can log in with your Google account and you can reserve the parts you find instead of ordering straight away.</p>
+              <dl class="proj__meta">
+                <div><dt data-i18n="proj.stack">Built with</dt><dd>Next.js / React / Google OAuth / Vercel</dd></div>
+                <div><dt data-i18n="proj.live">Live site</dt><dd><a class="link" href="https://autobot-unasat.vercel.app/" target="_blank" rel="noopener">autobot-unasat.vercel.app</a></dd></div>
+              </dl>
+            </div>
+          </article>
+          <article class="proj" data-reveal>
+            <a class="proj__link" href="https://597-sharpedge-visuals.vercel.app/" target="_blank" rel="noopener" aria-labelledby="p-sharpedge">
+              <div class="proj__media"><img src="img/projects/sharpedge.webp" srcset="img/projects/sharpedge-900.webp 900w, img/projects/sharpedge.webp 1600w" sizes="(min-width: 48rem) 48vw, 100vw" alt="Screenshot of the SharpEdge Visuals website" width="1600" height="765" loading="lazy" decoding="async"></div>
+              <div class="proj__info">
+                <span class="proj__num">02</span>
+                <div>
+                  <p class="proj__cat" data-i18n="proj.sharpedge.cat">Photography / Booking</p>
+                  <h3 class="proj__name" id="p-sharpedge">SharpEdge Visuals</h3>
+                  <p class="proj__kind" data-i18n="proj.sharpedge.kind">A photography studio, carried by design.</p>
+                </div>
+                <span class="proj__arrow lift"><span class="arr" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3.5 10.5l7-7M4.5 3.5h6v6"/></svg><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3.5 10.5l7-7M4.5 3.5h6v6"/></svg></span></span>
+              </div>
+            </a>
+            <div class="proj__more">
+              <p data-i18n="proj.sharpedge.desc">A website for a photography business, with an overview of what is offered and a booking flow for a shoot. This one leaned the most on the design side: the layout and the photography had to carry it.</p>
+              <dl class="proj__meta">
+                <div><dt data-i18n="proj.stack">Built with</dt><dd>Vercel <!-- TODO Shakeel: add the technologies you actually used. --></dd></div>
+                <div><dt data-i18n="proj.live">Live site</dt><dd><a class="link" href="https://597-sharpedge-visuals.vercel.app/" target="_blank" rel="noopener">597-sharpedge-visuals.vercel.app</a></dd></div>
+              </dl>
+            </div>
+          </article>
+          <article class="proj" data-reveal>
+            <a class="proj__link" href="https://sranankapper.vercel.app/" target="_blank" rel="noopener" aria-labelledby="p-sranankapper">
+              <div class="proj__media"><img src="img/projects/sranangkapper.webp" srcset="img/projects/sranangkapper-900.webp 900w, img/projects/sranangkapper.webp 1600w" sizes="(min-width: 48rem) 48vw, 100vw" alt="Screenshot of the Sranan Kapper website" width="1600" height="762" loading="lazy" decoding="async"></div>
+              <div class="proj__info">
+                <span class="proj__num">03</span>
+                <div>
+                  <p class="proj__cat" data-i18n="proj.sranankapper.cat">Service / Booking</p>
+                  <h3 class="proj__name" id="p-sranankapper">Sranan Kapper</h3>
+                  <p class="proj__kind" data-i18n="proj.sranankapper.kind">Book a barber without calling first.</p>
+                </div>
+                <span class="proj__arrow lift"><span class="arr" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3.5 10.5l7-7M4.5 3.5h6v6"/></svg><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3.5 10.5l7-7M4.5 3.5h6v6"/></svg></span></span>
+              </div>
+            </a>
+            <div class="proj__more">
+              <p data-i18n="proj.sranankapper.desc">A booking platform for barbershops where customers can find the shops that are listed, browse the services they offer, pick a time and book an appointment without having to call first.</p>
+              <dl class="proj__meta">
+                <div><dt data-i18n="proj.stack">Built with</dt><dd>Vercel <!-- TODO Shakeel: add the technologies you actually used. --></dd></div>
+                <div><dt data-i18n="proj.live">Live site</dt><dd><a class="link" href="https://sranankapper.vercel.app/" target="_blank" rel="noopener">sranankapper.vercel.app</a></dd></div>
+              </dl>
+            </div>
+          </article>
+          <article class="proj" data-reveal>
+            <a class="proj__link" href="https://bookinsteps.vercel.app/" target="_blank" rel="noopener" aria-labelledby="p-bookinsteps">
+              <div class="proj__media"><img src="img/projects/bookinsteps.webp" srcset="img/projects/bookinsteps-900.webp 900w, img/projects/bookinsteps.webp 1600w" sizes="(min-width: 48rem) 48vw, 100vw" alt="Screenshot of the BookInSteps website" width="1600" height="778" loading="lazy" decoding="async"></div>
+              <div class="proj__info">
+                <span class="proj__num">04</span>
+                <div>
+                  <p class="proj__cat" data-i18n="proj.bookinsteps.cat">Booking / Web app</p>
+                  <h3 class="proj__name" id="p-bookinsteps">BookInSteps</h3>
+                  <p class="proj__kind" data-i18n="proj.bookinsteps.kind">A booking in four steps, not five phone calls.</p>
+                </div>
+                <span class="proj__arrow lift"><span class="arr" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3.5 10.5l7-7M4.5 3.5h6v6"/></svg><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3.5 10.5l7-7M4.5 3.5h6v6"/></svg></span></span>
+              </div>
+            </a>
+            <div class="proj__more">
+              <p data-i18n="proj.bookinsteps.desc">A booking system for barbers, salons and other service businesses. Customers book online at any time of day: they choose a service, a date and a time, add their details and they are booked. The business manages all of its appointments in one place.</p>
+              <dl class="proj__meta">
+                <div><dt data-i18n="proj.stack">Built with</dt><dd>Vercel <!-- TODO Shakeel: add the technologies you actually used. --></dd></div>
+                <div><dt data-i18n="proj.live">Live site</dt><dd><a class="link" href="https://bookinsteps.vercel.app/" target="_blank" rel="noopener">bookinsteps.vercel.app</a></dd></div>
+              </dl>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="next-title">
+      <div class="wrap split">
+        <div>
+          <p class="label"><span>02 / </span><span data-i18n="work.next.title">Next</span></p>
+        </div>
+        <div class="prose" data-reveal>
+          <p data-i18n-html="work.next.text">I keep adding to this page as I finish new things. If you want to know what I am working on at the moment, the <a class="link link--accent" href="index.html">home page</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="closer" id="contact" aria-labelledby="closer-title">
+      <div class="wrap">
+        <p class="label"><span>03 / </span><span data-i18n="contact.title">Get in touch</span></p>
+        <div class="closer__grid">
+          <div class="closer__head"><h2 class="closer__title" id="closer-title" data-closer><span class="line"><span data-i18n="closer.l1">Let’s build</span></span><span class="line line--accent"><span data-i18n="closer.l2">something.</span></span></h2></div>
+          <div class="closer__side" data-reveal>
+            <p class="closer__q" data-i18n="home.contact.heading1">Have a project in mind?</p>
+            <p class="closer__text" data-i18n="home.contact.text">I am open to internships, collaborations and projects I can learn from. Email or WhatsApp me anytime.</p>
+            <a class="btn" data-magnetic href="contact.html"><span data-i18n="contact.title">Get in touch</span><span class="arr" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3.5 10.5l7-7M4.5 3.5h6v6"/></svg><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3.5 10.5l7-7M4.5 3.5h6v6"/></svg></span></a>
+            <p class="closer__links"><a class="link" href="mailto:shakeelramdhiansing@gmail.com" data-i18n="footer.email">Email</a><a class="link" href="https://wa.me/5978685952" target="_blank" rel="noopener">WhatsApp</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
   </main>
 
   <footer class="foot">
     <div class="wrap foot__in">
-      <p class="foot__meta mono">
-        <span>&copy; <span data-year>2026</span> Shakeel Ramdhiansing</span>
-        <span data-i18n="footer.updated">Last updated May 2026</span>
-      </p>
-      <ul class="foot__links mono">
+      <div>
+        <a class="brand" href="index.html">shakeel.</a>
+        <p class="foot__copy">&copy; <span data-year>2026</span> Shakeel Ramdhiansing</p>
+      </div>
+      <ul class="foot__links">
         <li><a class="link" href="mailto:shakeelramdhiansing@gmail.com" data-i18n="footer.email">Email</a></li>
-        <li><a class="link" href="https://github.com/Shwek07" target="_blank" rel="noopener">GitHub</a></li>
         <li><a class="link" href="https://wa.me/5978685952" target="_blank" rel="noopener">WhatsApp</a></li>
+        <li><a class="link" href="https://github.com/Shwek07" target="_blank" rel="noopener">GitHub</a></li>
       </ul>
-      <a class="icon-btn" href="#main" aria-label="Back to top" data-i18n-aria-label="footer.backToTop">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
-      </a>
+      <div class="foot__end">
+        <div class="lang" role="group" aria-label="Language" data-i18n-aria-label="lang.aria">
+          <button class="lang__btn" type="button" data-lang="en" aria-pressed="true">EN</button><span class="lang__sep" aria-hidden="true">/</span><button class="lang__btn" type="button" data-lang="nl" aria-pressed="false">NL</button>
+        </div>
+        <a class="totop lift" href="#main"><span data-i18n="footer.backToTop">Back to top</span><span class="arr arr--up" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M7 12V2M3 6l4-4 4 4"/></svg><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M7 12V2M3 6l4-4 4 4"/></svg></span></a>
+      </div>
     </div>
   </footer>
 
@@ -193,6 +261,5 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
   <script src="js/main.js" defer></script>
   <script src="js/motion.js" defer></script>
-
 </body>
 </html>

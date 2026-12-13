@@ -7,7 +7,7 @@
 
    Order of preference:
    1. The theme the visitor picked before (saved in localStorage)
-   2. The system setting (prefers-color-scheme)
+   2. Light, the default
    ========================================================================== */
 
 (function () {
@@ -15,7 +15,6 @@
 
   var STORAGE_KEY = 'shakeel-theme';
   var root = document.documentElement;
-  var darkQuery = window.matchMedia('(prefers-color-scheme: dark)');
   var motionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
 
   /* The theme we mean to be on. See applyAnimated for why the data-theme
@@ -106,7 +105,8 @@
     }).catch(function () {});
   }
 
-  chosen = readSaved() || (darkQuery.matches ? 'dark' : 'light');
+  /* Light is the default; only a saved choice changes that. */
+  chosen = readSaved() || 'light';
   apply(chosen);
 
   /* Small API used by js/main.js to wire up the button in the navigation. */
@@ -129,12 +129,4 @@
       return next;
     }
   };
-
-  /* If the visitor never picked a theme, keep following their system setting. */
-  darkQuery.addEventListener('change', function (event) {
-    if (!readSaved()) {
-      chosen = event.matches ? 'dark' : 'light';
-      apply(chosen);
-    }
-  });
 })();

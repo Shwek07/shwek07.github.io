@@ -39,6 +39,8 @@
       var label = t(next, next === 'theme.toLight' ? 'Switch to light theme' : 'Switch to dark theme');
       button.setAttribute('aria-label', label);
       button.setAttribute('title', label);
+      var text = button.querySelector('[data-theme-label]');
+      if (text) text.textContent = window.Theme.current() === 'dark' ? t('theme.dark', 'Dark') : t('theme.light', 'Light');
     }
 
     describe();
@@ -199,7 +201,7 @@
     var nav = document.querySelector('.nav');
     if (nav) nav.classList.add('has-spy');
 
-    var header = document.querySelector('.site-header');
+    var header = document.querySelector('[data-header]');
     var order = Array.prototype.slice.call(sections);
     var current = null;
     var queued = false;
@@ -264,10 +266,44 @@
     });
   }
 
+  /* 6. Technology ticker ---------------------------------------------------
+     Built from the toolkit list on the page, so the technologies are written
+     down once. The first group is read by screen readers; the copies that make
+     the loop seamless are hidden from them. js/motion.js moves the track. */
+  function setUpTicker() {
+    var ticker = document.querySelector('[data-ticker]');
+    var track = ticker && ticker.querySelector('[data-ticker-track]');
+    var tools = document.querySelectorAll('[data-tools] .tool');
+    if (!track || !tools.length) return;
+
+    function group(hidden) {
+      var list = document.createElement('ul');
+      list.className = 'ticker__group';
+      if (hidden) list.setAttribute('aria-hidden', 'true');
+      tools.forEach(function (tool) {
+        var item = document.createElement('li');
+        item.className = 'ticker__item';
+        item.setAttribute('style', tool.getAttribute('style'));
+        item.innerHTML = '<span class="ticker__icon" aria-hidden="true"></span>';
+        var name = document.createElement('span');
+        name.textContent = tool.querySelector('.tool__name').textContent;
+        item.appendChild(name);
+        list.appendChild(item);
+      });
+      return list;
+    }
+
+    /* Three copies cover even very wide screens while the track moves by one. */
+    track.appendChild(group(false));
+    track.appendChild(group(true));
+    track.appendChild(group(true));
+  }
+
   setUpThemeToggle();
   setUpMenu();
   setUpHeader();
   setUpVisibilityPause();
   setUpScrollSpy();
   setUpYear();
+  setUpTicker();
 })();

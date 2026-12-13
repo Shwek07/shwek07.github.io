@@ -458,6 +458,83 @@
     'about.path.title': 'School en werk tot nu toe'
   });
 
+  /* v3 editorial redesign. */
+  Object.assign(translations.en, {
+    'meta.home.desc': 'Portfolio of Shakeel Ramdhiansing, a fourth-year Software Engineering student from Suriname who builds modern, scalable web applications, from idea to production.',
+    'cta.talk': 'Let’s talk',
+    'theme.light': 'Light',
+    'theme.dark': 'Dark',
+    'hero.hello': 'Hello, I’m',
+    'hero.lead1': 'I build modern digital experiences.',
+    'hero.lead2': 'Designed with purpose. Built to perform.',
+    'hero.explore': 'Explore my work',
+    'hero.disciplines': 'Design + Development',
+    'hero.claim1': 'Thoughtful interfaces.',
+    'hero.claim2': 'Reliable code.',
+    'hero.based1': 'Based in Suriname.',
+    'hero.based2': 'Building for the web.',
+    'home.work.heading3': 'Work that makes an impact.',
+    'proj.autobot.cat': 'Automotive / Platform',
+    'proj.sharpedge.cat': 'Photography / Booking',
+    'proj.sranankapper.cat': 'Service / Booking',
+    'proj.bookinsteps.cat': 'Booking / Web app',
+    'home.about.label': 'About me',
+    'home.about.heading': 'Creative thinking. Technical execution.',
+    'home.about.more': 'More about me',
+    'home.edu.label': 'Education &amp; experience',
+    'closer.l1': 'Let’s build',
+    'closer.l2': 'something.'
+  });
+
+  Object.assign(translations.nl, {
+    'cta.talk': 'Laten we praten',
+    'theme.light': 'Licht',
+    'theme.dark': 'Donker',
+    'hero.hello': 'Hallo, ik ben',
+    'hero.lead1': 'Ik bouw moderne digitale ervaringen.',
+    'hero.lead2': 'Ontworpen met een doel. Gebouwd om te presteren.',
+    'hero.explore': 'Bekijk mijn werk',
+    'hero.disciplines': 'Design + Development',
+    'hero.claim1': 'Doordachte interfaces.',
+    'hero.claim2': 'Betrouwbare code.',
+    'hero.based1': 'Gevestigd in Suriname.',
+    'hero.based2': 'Bouwen voor het web.',
+    'home.work.heading3': 'Werk dat impact maakt.',
+    'proj.autobot.cat': 'Automotive / Platform',
+    'proj.sharpedge.cat': 'Fotografie / Boeken',
+    'proj.sranankapper.cat': 'Dienstverlening / Boeken',
+    'proj.bookinsteps.cat': 'Boeken / Webapp',
+    'home.about.label': 'Over mij',
+    'home.about.heading': 'Creatief denken. Technische uitvoering.',
+    'home.about.more': 'Meer over mij',
+    'home.edu.label': 'Opleiding &amp; ervaring',
+    'closer.l1': 'Laten we iets',
+    'closer.l2': 'bouwen.'
+  });
+
+  /* Technical toolkit + ticker. */
+  Object.assign(translations.en, {
+    'toolkit.label': 'Toolkit',
+    'toolkit.title': 'My technical toolkit.',
+    'toolkit.databases': 'Databases',
+    'toolkit.tools': 'Development tools',
+    'toolkit.frontend.sub': 'Interfaces that are fast, accessible and pleasant to use.',
+    'toolkit.backend.sub': 'Logic, sign-in and the data behind the screen.',
+    'toolkit.databases.sub': 'Structured storage, from local MySQL to the cloud.',
+    'toolkit.tools.sub': 'Version control, deployment and design.'
+  });
+
+  Object.assign(translations.nl, {
+    'toolkit.label': 'Toolkit',
+    'toolkit.title': 'Mijn technische toolkit.',
+    'toolkit.databases': 'Databases',
+    'toolkit.tools': 'Ontwikkeltools',
+    'toolkit.frontend.sub': 'Interfaces die snel, toegankelijk en prettig in gebruik zijn.',
+    'toolkit.backend.sub': 'Logica, inloggen en de data achter het scherm.',
+    'toolkit.databases.sub': 'Gestructureerde opslag, van lokale MySQL tot de cloud.',
+    'toolkit.tools.sub': 'Versiebeheer, deployment en ontwerp.'
+  });
+
   var listeners = [];
   var current = DEFAULT_LANG;
 
