@@ -150,11 +150,14 @@
   });
 
   /* Section headings that are not marked individually rise with the rest. */
-  var heads = $$('.shead > div:first-child, .about > div:first-child > .label, .about > div:first-child > .h2, .split > div:first-child');
-  heads.forEach(function (el) {
-    gsap.from(el, {
-      autoAlpha: 0, y: RISE, duration: REVEAL, ease: EASE,
-      scrollTrigger: { trigger: el, start: 'top 92%', once: true }
+  /* Section intros fade up in order: label, heading, supporting text. */
+  var intros = $$('.shead, .about > div:first-child, .split > div:first-child');
+  intros.forEach(function (intro) {
+    var parts = $$(':scope > .label, :scope > .h2, :scope > div > .label, :scope > div > .h2, :scope > .shead__note', intro);
+    if (!parts.length) return;
+    gsap.from(parts, {
+      autoAlpha: 0, y: RISE, duration: REVEAL, ease: EASE, stagger: STAGGER,
+      scrollTrigger: { trigger: intro, start: 'top 90%', once: true }
     });
   });
 
@@ -236,7 +239,7 @@
   /* Safety net for very fast scrolling or jumps: once scrolling stops,
      anything above the bottom of the screen that is still hidden comes in. */
   ScrollTrigger.addEventListener('scrollEnd', function () {
-    $$('[data-reveal], .tool').forEach(function (el) {
+    $$('[data-reveal], .tool, .shead .label, .shead .h2, .shead__note, .split .label, .split .h2').forEach(function (el) {
       if (el.getBoundingClientRect().top > window.innerHeight) return;
       if (gsap.getProperty(el, 'autoAlpha') < 1) {
         gsap.to(el, { autoAlpha: 1, y: 0, duration: 0.4, ease: EASE, overwrite: 'auto' });

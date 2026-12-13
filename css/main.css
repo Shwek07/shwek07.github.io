@@ -366,19 +366,18 @@ main:focus { outline: none; }
 .hero__meta { display: flex; justify-content: space-between; gap: 16px; }
 
 .hero__word {
-  --stroke: clamp(3px, calc(0.24vw + 1.6px), 6.5px);
+  --stroke: clamp(4px, calc(0.34vw + 2.2px), 9px);
   position: relative; z-index: 1;
   margin-top: clamp(8px, 1.2vw, 18px);
   font-family: var(--f-display); font-weight: 700; text-transform: uppercase;
   font-size: var(--fs); line-height: 0.86; letter-spacing: -0.008em;
   color: var(--accent);
-  /* Thin outline. Painted under the fill, so only its outer half shows. */
-  -webkit-text-stroke: var(--stroke) rgba(23, 23, 23, 0.42);
+  /* Black outline. Painted under the fill, so only its outer half shows. */
+  -webkit-text-stroke: var(--stroke) #0A0A0A;
   paint-order: stroke fill;
   text-align: center; white-space: nowrap;
   user-select: none;
 }
-[data-theme="dark"] .hero__word { -webkit-text-stroke-color: rgba(245, 245, 245, 0.38); }
 .hero__letters { display: inline-flex; overflow: clip; overflow-clip-margin: 0.03em; padding-block: 0.04em 0.02em; }
 .hero__l { display: block; will-change: transform; }
 
@@ -469,13 +468,13 @@ main:focus { outline: none; }
 }
 
 /* 7. Section heads --------------------------------------------------------- */
-.shead {
-  display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 20px 40px;
-  margin-bottom: clamp(36px, 5vw, 64px);
-}
-.shead .h2 { margin-top: 14px; }
-.shead__note { max-width: 34ch; color: var(--muted); font-size: 15px; }
-.shead__note a { color: var(--fg); font-weight: 600; display: inline-flex; align-items: center; gap: 8px; margin-top: 8px; }
+/* Stacked intro: label, heading, supporting text, then an optional link. */
+.shead { display: block; margin-bottom: clamp(40px, 5vw, 64px); }
+.shead .h2 { margin-top: 16px; }
+.shead__note { margin-top: clamp(16px, 1.6vw, 22px); max-width: 52ch; color: var(--muted); font-size: clamp(15px, 1.1vw, 17px); line-height: 1.6; }
+.shead__note p { margin: 0; }
+.shead__note a { color: var(--fg); font-weight: 600; display: inline-flex; align-items: center; gap: 8px; margin-top: 14px; transition: gap 0.25s var(--ease); }
+@media (hover: hover) { .shead__note a:hover { gap: 12px; } }
 
 /* 8. Projects -------------------------------------------------------------- */
 .projects { display: grid; gap: clamp(44px, 5vw, 64px) clamp(20px, 2.4vw, 36px); }
@@ -696,7 +695,6 @@ html:not(.motion-on) .ticker__group { padding-left: var(--pad); }
 .phead__title .line > span { display: block; }
 .phead__row { display: grid; gap: 24px; margin-top: clamp(24px, 3vw, 40px); }
 .phead__lead { font-size: clamp(17px, 1.45vw, 22px); line-height: 1.45; letter-spacing: -0.015em; max-width: 46ch; font-weight: 500; }
-@media (min-width: 56rem) { .phead__row { grid-template-columns: 1fr 1fr; } .phead__lead { grid-column: 2; } }
 
 .prose p + p { margin-top: 14px; }
 .prose p { color: var(--muted); font-size: 16px; max-width: 62ch; }
@@ -711,9 +709,8 @@ html:not(.motion-on) .ticker__group { padding-left: var(--pad); }
 .chapter:first-child { border-top: 0; padding-top: 0; }
 @media (min-width: 40rem) { .chapter { grid-template-columns: 150px 1fr; } }
 .chapter .prose p { color: var(--fg); opacity: 0.86; }
-.split { display: grid; gap: 40px clamp(40px, 6vw, 120px); }
-@media (min-width: 56rem) { .split { grid-template-columns: 1fr 1fr; } }
-.split .h2 { margin-top: 14px; }
+.split { display: grid; gap: clamp(32px, 4vw, 56px); }
+.split .h2 { margin-top: 16px; }
 
 /* Contact page */
 .contact { display: grid; gap: 64px clamp(40px, 6vw, 120px); }
