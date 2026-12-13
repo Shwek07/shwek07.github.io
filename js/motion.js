@@ -11,7 +11,7 @@
    1. Hero: entrance, pointer parallax, scroll parallax
    2. Oversized lines rising out of a mask (closer + page titles)
    3. Block reveals (batched, once)
-   4. Project image reveal
+   4. (Project reveals live in js/projects.js)
    5. Magnetic buttons
    ========================================================================== */
 
@@ -167,17 +167,8 @@
     });
   });
 
-  /* 4. Project images: a soft clip reveal, then the image settles. --------- */
-  $$('.proj__media').forEach(function (media) {
-    var image = $('img', media);
-    var st = { trigger: media, start: 'top 92%', once: true };
-    gsap.fromTo(media, { clipPath: 'inset(8% 0% 0% 0%)' }, {
-      clipPath: 'inset(0% 0% 0% 0%)', duration: 0.8, ease: EASE, scrollTrigger: st
-    });
-    gsap.fromTo(image, { scale: 1.08 }, {
-      scale: 1.001, duration: 0.8, ease: EASE, clearProps: 'transform', scrollTrigger: st
-    });
-  });
+  /* 4. Project previews are animated by js/projects.js, next to the markup
+     it renders. */
 
   /* 5. Magnetic buttons ---------------------------------------------------- */
   if (finePointer.matches) {

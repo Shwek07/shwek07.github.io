@@ -127,10 +127,6 @@
       'home.contact.text': 'I am open to internships, collaborations and projects I can learn from. Email or WhatsApp me anytime.',
 
       /* --- projects (names and technologies stay as they are) --- */
-      'proj.autobot.desc': 'A car parts platform where you first select your car and then only see the parts that actually fit it. There is a chatbot that helps you search, you can log in with your Google account and you can reserve the parts you find instead of ordering straight away.',
-      'proj.sranankapper.desc': 'A booking platform for barbershops where customers can find the shops that are listed, browse the services they offer, pick a time and book an appointment without having to call first.',
-      'proj.sharpedge.desc': 'A website for a photography business, with an overview of what is offered and a booking flow for a shoot. This one leaned the most on the design side: the layout and the photography had to carry it.',
-      'proj.bookinsteps.desc': 'A booking system for barbers, salons and other service businesses. Customers book online at any time of day: they choose a service, a date and a time, add their details and they are booked. The business manages all of its appointments in one place.',
       'proj.live': 'Live site',
       'proj.todoStack': 'add tech stack',
       'proj.shotAlt': 'Screenshot of',
@@ -176,7 +172,7 @@
       /* --- work page --- */
       'work.eyebrow': 'Work',
       'work.title': 'Projects',
-      'work.lead': 'Four projects I built during my studies and in my own time. All of them are live, so you can click through them yourself.',
+      'work.lead': 'Websites and web applications for restaurants, local businesses and online platforms, designed and built from the first sketch to a live product. Every project below is online, so you can explore it yourself.',
       'work.next.title': 'Next',
       'work.next.text': 'I keep adding to this page as I finish new things. If you want to know what I am working on at the moment, the <a class="link link--accent" href="index.html">home page</a> has a short overview, or you can just <a class="link link--accent" href="contact.html">get in touch</a>.',
 
@@ -306,10 +302,6 @@
       'home.contact.text': 'Ik sta open voor stages, samenwerkingen en projecten waar ik van kan leren. Mail of WhatsApp me wanneer je wilt.',
 
       /* --- projects --- */
-      'proj.autobot.desc': 'Een platform voor auto-onderdelen waarbij je eerst je auto kiest en daarna alleen de onderdelen ziet die er echt op passen. Er zit een chatbot in die helpt met zoeken, je kunt inloggen met je Google-account en je kunt onderdelen reserveren in plaats van direct bestellen.',
-      'proj.sranankapper.desc': 'Een boekingsplatform voor barbershops waar klanten de aangesloten zaken kunnen vinden, hun diensten kunnen bekijken, een tijd kiezen en een afspraak maken zonder eerst te bellen.',
-      'proj.sharpedge.desc': 'Een website voor een fotografiebedrijf, met een overzicht van het aanbod en een boekingsflow voor een shoot. Bij dit project lag de nadruk het meest op het ontwerp: de opmaak en de foto’s moesten het dragen.',
-      'proj.bookinsteps.desc': 'Een boekingssysteem voor kappers, salons en andere dienstverleners. Klanten boeken op elk moment van de dag online: ze kiezen een dienst, een datum en een tijd, vullen hun gegevens in en de afspraak staat. De zaak beheert al haar afspraken op één plek.',
       'proj.live': 'Live site',
       'proj.todoStack': 'stack toevoegen',
       'proj.shotAlt': 'Schermafbeelding van',
@@ -355,7 +347,7 @@
       /* --- work page --- */
       'work.eyebrow': 'Werk',
       'work.title': 'Projecten',
-      'work.lead': 'Vier projecten die ik tijdens mijn studie en in mijn eigen tijd heb gebouwd. Ze staan allemaal live, dus je kunt er zelf doorheen klikken.',
+      'work.lead': 'Websites en webapplicaties voor restaurants, lokale bedrijven en online platforms, ontworpen en gebouwd van de eerste schets tot een live product. Elk project hieronder staat online, dus je kunt het zelf bekijken.',
       'work.next.title': 'Verder',
       'work.next.text': 'Ik vul deze pagina aan zodra ik iets nieuws af heb. Wil je weten waar ik nu aan werk, dan staat er een kort overzicht op de <a class="link link--accent" href="index.html">homepage</a>, of je kunt gewoon <a class="link link--accent" href="contact.html">contact opnemen</a>.',
 
@@ -390,16 +382,12 @@
     'form.note': 'Nothing was sent from this page, because there is no server behind the form yet. Your message is ready to go from your own mail app:',
     'home.currently.workingValue': 'Looking for an internship to finish my fourth year',
     'home.currently.buildingValue': 'Modern, scalable web applications',
-    'home.work.intro': 'Four projects, all of them live, so you can click through them yourself.',
-    'home.work.all': 'See the project index',
+    'home.work.intro': 'A selection of recent websites and web apps. All of them are live, so you can click through them yourself.',
+    'home.work.all': 'View all projects',
     'hero.available': 'Open to an internship',
     'hero.side': 'Fourth-year student at Unasat. I care about the code behind a product and the experience of the person using it.',
     'hero.scroll': 'Scroll',
     'home.intro.label': 'In short',
-    'proj.autobot.kind': 'Car parts, matched to your car.',
-    'proj.sranankapper.kind': 'Book a barber without calling first.',
-    'proj.sharpedge.kind': 'A photography studio, carried by design.',
-    'proj.bookinsteps.kind': 'A booking in four steps, not five phone calls.',
     'proj.stack': 'Built with',
     'proj.visit': 'Visit',
     'proj.cursor': 'View live',
@@ -412,7 +400,7 @@
     'simplify.step4': 'Write it down',
     'simplify.step5': 'Call back to confirm',
     'simplify.result': 'Booked.',
-    'simplify.resultNote': 'That is what Sranan Kapper and BookInSteps do.',
+    'simplify.resultNote': 'That is what BookInSteps does.',
     'simplify.try': 'Try it yourself on BookInSteps',
     'simplify.button': 'Hold to simplify',
     'simplify.buttonDone': 'Show the old way again',
@@ -426,16 +414,12 @@
     'meta.home.desc': 'Portfolio van Shakeel Ramdhiansing, vierdejaars student Software Engineering uit Suriname die moderne, schaalbare webapplicaties bouwt, van idee tot productie.',
     'form.note': 'Er is niets vanaf deze pagina verstuurd, want er zit nog geen server achter het formulier. Je bericht staat klaar in je eigen mailprogramma:',
     'home.currently.workingValue': 'Op zoek naar een stage om mijn vierde jaar af te ronden',
-    'home.work.intro': 'Vier projecten, allemaal live, dus je kunt er zelf doorheen klikken.',
-    'home.work.all': 'Bekijk de projectindex',
+    'home.work.intro': 'Een selectie van recente websites en webapps. Ze staan allemaal live, dus je kunt er zelf doorheen klikken.',
+    'home.work.all': 'Bekijk alle projecten',
     'hero.available': 'Beschikbaar voor een stage',
     'hero.side': 'Vierdejaars student aan Unasat. Ik let op de code achter een product en op de ervaring van wie het gebruikt.',
     'hero.scroll': 'Scroll',
     'home.intro.label': 'In het kort',
-    'proj.autobot.kind': 'Auto-onderdelen die passen op jouw auto.',
-    'proj.sranankapper.kind': 'Een kapper boeken zonder eerst te bellen.',
-    'proj.sharpedge.kind': 'Een fotostudio, gedragen door ontwerp.',
-    'proj.bookinsteps.kind': 'Boeken in vier stappen, niet in vijf telefoontjes.',
     'proj.stack': 'Gebouwd met',
     'proj.visit': 'Bekijk',
     'proj.cursor': 'Live bekijken',
@@ -448,7 +432,7 @@
     'simplify.step4': 'Het opschrijven',
     'simplify.step5': 'Terugbellen om te bevestigen',
     'simplify.result': 'Geboekt.',
-    'simplify.resultNote': 'Dat doen Sranan Kapper en BookInSteps.',
+    'simplify.resultNote': 'Dat doet BookInSteps.',
     'simplify.try': 'Probeer het zelf op BookInSteps',
     'simplify.button': 'Ingedrukt houden',
     'simplify.buttonDone': 'Toon de oude manier weer',
@@ -474,10 +458,6 @@
     'hero.based1': 'Based in Suriname.',
     'hero.based2': 'Building for the web.',
     'home.work.heading3': 'Work that makes an impact.',
-    'proj.autobot.cat': 'Automotive / Platform',
-    'proj.sharpedge.cat': 'Photography / Booking',
-    'proj.sranankapper.cat': 'Service / Booking',
-    'proj.bookinsteps.cat': 'Booking / Web app',
     'home.about.label': 'About me',
     'home.about.heading': 'Creative thinking. Technical execution.',
     'home.about.more': 'More about me',
@@ -500,10 +480,6 @@
     'hero.based1': 'Gevestigd in Suriname.',
     'hero.based2': 'Bouwen voor het web.',
     'home.work.heading3': 'Werk dat impact maakt.',
-    'proj.autobot.cat': 'Automotive / Platform',
-    'proj.sharpedge.cat': 'Fotografie / Boeken',
-    'proj.sranankapper.cat': 'Dienstverlening / Boeken',
-    'proj.bookinsteps.cat': 'Boeken / Webapp',
     'home.about.label': 'Over mij',
     'home.about.heading': 'Creatief denken. Technische uitvoering.',
     'home.about.more': 'Meer over mij',
@@ -533,6 +509,34 @@
     'toolkit.backend.sub': 'Logica, inloggen en de data achter het scherm.',
     'toolkit.databases.sub': 'Gestructureerde opslag, van lokale MySQL tot de cloud.',
     'toolkit.tools.sub': 'Versiebeheer, deployment en ontwerp.'
+  });
+
+  /* Project showcase. Project names, categories and descriptions live in
+     js/projects.js and are added through I18n.add. */
+  Object.assign(translations.en, {
+    'proj.view': 'View project',
+    'proj.newTab': ' (opens in a new tab)',
+    'work.filter.aria': 'Filter projects by category',
+    'work.filter.all': 'All',
+    'work.filter.websites': 'Websites',
+    'work.filter.platforms': 'Platforms & web apps',
+    'work.filter.status': '{n} projects shown',
+    'work.count': 'Live projects',
+    'work.listAria': 'Projects',
+    'proj.more': 'Project details'
+  });
+
+  Object.assign(translations.nl, {
+    'proj.view': 'Bekijk project',
+    'proj.newTab': ' (opent in een nieuw tabblad)',
+    'work.filter.aria': 'Filter projecten op categorie',
+    'work.filter.all': 'Alles',
+    'work.filter.websites': 'Websites',
+    'work.filter.platforms': 'Platforms & webapps',
+    'work.filter.status': '{n} projecten getoond',
+    'work.count': 'Live projecten',
+    'work.listAria': 'Projecten',
+    'proj.more': 'Projectdetails'
   });
 
   var listeners = [];
@@ -622,6 +626,10 @@
       return current;
     },
     set: set,
+    /* Used by projects.js to register strings kept with the project data. */
+    add: function (lang, dict) {
+      if (translations[lang]) Object.assign(translations[lang], dict);
+    },
     /* Used by contact.js so its messages follow the language too. */
     onChange: function (fn) {
       listeners.push(fn);

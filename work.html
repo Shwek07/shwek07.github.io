@@ -98,120 +98,33 @@
   </div>
 
   <main id="main" tabindex="-1">
-    <section class="phead" aria-labelledby="page-title">
+    <section class="phead phead--work" aria-labelledby="page-title">
       <div class="wrap">
         <div class="hero__meta eyebrow">
           <p data-i18n="work.eyebrow">Work</p>
           <p><span data-i18n="home.facts.based">Based in</span> <span data-i18n="home.facts.basedValue">Suriname</span></p>
         </div>
-        <h1 class="phead__title" id="page-title" data-closer><span class="line"><span data-i18n="work.title">Projects</span></span></h1>
-        <div class="phead__row" data-reveal>
-          <p class="phead__lead" data-i18n="work.lead">Four projects I built during my studies and in my own time. All of them are live, so you can click through them yourself.</p>
+        <div class="phead__top">
+          <h1 class="phead__title phead__title--outline" id="page-title" data-work-title><span class="line"><span data-i18n="work.title">Projects</span></span></h1>
+          <p class="phead__count" data-reveal><span class="phead__count-n" data-pj-count>09</span><span data-i18n="work.count">Live projects</span></p>
         </div>
+        <p class="phead__lead phead__lead--work" data-reveal data-i18n="work.lead">Websites and web applications for restaurants, local businesses and online platforms, designed and built from the first sketch to a live product. Every project below is online, so you can explore it yourself.</p>
+        <div class="pj-filters" role="group" aria-label="Filter projects by category" data-i18n-aria-label="work.filter.aria" data-pj-filters data-reveal></div>
+        <p class="sr-only" role="status" data-pj-status></p>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="index-title">
+    <section class="section section--projects" aria-label="Projects" data-i18n-aria-label="work.listAria">
       <div class="wrap">
-        <div class="shead">
-          <div>
-            <p class="label"><span>01 / </span><span data-i18n="home.work.title">Selected work</span></p>
-            <h2 class="h2" id="index-title" data-i18n="home.work.heading3">Work that makes an impact.</h2>
-          </div>
-        </div>
-        <div class="projects">
-          <article class="proj" data-reveal>
-            <a class="proj__link" href="https://autobot-unasat.vercel.app/" target="_blank" rel="noopener" aria-labelledby="p-autobot">
-              <div class="proj__media"><img src="img/projects/autobot.webp" srcset="img/projects/autobot-900.webp 900w, img/projects/autobot.webp 1600w" sizes="(min-width: 48rem) 48vw, 100vw" alt="Screenshot of the AutoBot website" width="1600" height="774" loading="lazy" decoding="async"></div>
-              <div class="proj__info">
-                <span class="proj__num">01</span>
-                <div>
-                  <p class="proj__cat" data-i18n="proj.autobot.cat">Automotive / Platform</p>
-                  <h3 class="proj__name" id="p-autobot">AutoBot</h3>
-                  <p class="proj__kind" data-i18n="proj.autobot.kind">Car parts, matched to your car.</p>
-                </div>
-                <span class="proj__arrow lift"><span class="arr" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3.5 10.5l7-7M4.5 3.5h6v6"/></svg><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3.5 10.5l7-7M4.5 3.5h6v6"/></svg></span></span>
-              </div>
-            </a>
-            <div class="proj__more">
-              <p data-i18n="proj.autobot.desc">A car parts platform where you first select your car and then only see the parts that actually fit it. There is a chatbot that helps you search, you can log in with your Google account and you can reserve the parts you find instead of ordering straight away.</p>
-              <dl class="proj__meta">
-                <div><dt data-i18n="proj.stack">Built with</dt><dd>Next.js / React / Google OAuth / Vercel</dd></div>
-                <div><dt data-i18n="proj.live">Live site</dt><dd><a class="link" href="https://autobot-unasat.vercel.app/" target="_blank" rel="noopener">autobot-unasat.vercel.app</a></dd></div>
-              </dl>
-            </div>
-          </article>
-          <article class="proj" data-reveal>
-            <a class="proj__link" href="https://597-sharpedge-visuals.vercel.app/" target="_blank" rel="noopener" aria-labelledby="p-sharpedge">
-              <div class="proj__media"><img src="img/projects/sharpedge.webp" srcset="img/projects/sharpedge-900.webp 900w, img/projects/sharpedge.webp 1600w" sizes="(min-width: 48rem) 48vw, 100vw" alt="Screenshot of the SharpEdge Visuals website" width="1600" height="765" loading="lazy" decoding="async"></div>
-              <div class="proj__info">
-                <span class="proj__num">02</span>
-                <div>
-                  <p class="proj__cat" data-i18n="proj.sharpedge.cat">Photography / Booking</p>
-                  <h3 class="proj__name" id="p-sharpedge">SharpEdge Visuals</h3>
-                  <p class="proj__kind" data-i18n="proj.sharpedge.kind">A photography studio, carried by design.</p>
-                </div>
-                <span class="proj__arrow lift"><span class="arr" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3.5 10.5l7-7M4.5 3.5h6v6"/></svg><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3.5 10.5l7-7M4.5 3.5h6v6"/></svg></span></span>
-              </div>
-            </a>
-            <div class="proj__more">
-              <p data-i18n="proj.sharpedge.desc">A website for a photography business, with an overview of what is offered and a booking flow for a shoot. This one leaned the most on the design side: the layout and the photography had to carry it.</p>
-              <dl class="proj__meta">
-                <div><dt data-i18n="proj.stack">Built with</dt><dd>Vercel <!-- TODO Shakeel: add the technologies you actually used. --></dd></div>
-                <div><dt data-i18n="proj.live">Live site</dt><dd><a class="link" href="https://597-sharpedge-visuals.vercel.app/" target="_blank" rel="noopener">597-sharpedge-visuals.vercel.app</a></dd></div>
-              </dl>
-            </div>
-          </article>
-          <article class="proj" data-reveal>
-            <a class="proj__link" href="https://sranankapper.vercel.app/" target="_blank" rel="noopener" aria-labelledby="p-sranankapper">
-              <div class="proj__media"><img src="img/projects/sranangkapper.webp" srcset="img/projects/sranangkapper-900.webp 900w, img/projects/sranangkapper.webp 1600w" sizes="(min-width: 48rem) 48vw, 100vw" alt="Screenshot of the Sranan Kapper website" width="1600" height="762" loading="lazy" decoding="async"></div>
-              <div class="proj__info">
-                <span class="proj__num">03</span>
-                <div>
-                  <p class="proj__cat" data-i18n="proj.sranankapper.cat">Service / Booking</p>
-                  <h3 class="proj__name" id="p-sranankapper">Sranan Kapper</h3>
-                  <p class="proj__kind" data-i18n="proj.sranankapper.kind">Book a barber without calling first.</p>
-                </div>
-                <span class="proj__arrow lift"><span class="arr" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3.5 10.5l7-7M4.5 3.5h6v6"/></svg><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3.5 10.5l7-7M4.5 3.5h6v6"/></svg></span></span>
-              </div>
-            </a>
-            <div class="proj__more">
-              <p data-i18n="proj.sranankapper.desc">A booking platform for barbershops where customers can find the shops that are listed, browse the services they offer, pick a time and book an appointment without having to call first.</p>
-              <dl class="proj__meta">
-                <div><dt data-i18n="proj.stack">Built with</dt><dd>Vercel <!-- TODO Shakeel: add the technologies you actually used. --></dd></div>
-                <div><dt data-i18n="proj.live">Live site</dt><dd><a class="link" href="https://sranankapper.vercel.app/" target="_blank" rel="noopener">sranankapper.vercel.app</a></dd></div>
-              </dl>
-            </div>
-          </article>
-          <article class="proj" data-reveal>
-            <a class="proj__link" href="https://bookinsteps.vercel.app/" target="_blank" rel="noopener" aria-labelledby="p-bookinsteps">
-              <div class="proj__media"><img src="img/projects/bookinsteps.webp" srcset="img/projects/bookinsteps-900.webp 900w, img/projects/bookinsteps.webp 1600w" sizes="(min-width: 48rem) 48vw, 100vw" alt="Screenshot of the BookInSteps website" width="1600" height="778" loading="lazy" decoding="async"></div>
-              <div class="proj__info">
-                <span class="proj__num">04</span>
-                <div>
-                  <p class="proj__cat" data-i18n="proj.bookinsteps.cat">Booking / Web app</p>
-                  <h3 class="proj__name" id="p-bookinsteps">BookInSteps</h3>
-                  <p class="proj__kind" data-i18n="proj.bookinsteps.kind">A booking in four steps, not five phone calls.</p>
-                </div>
-                <span class="proj__arrow lift"><span class="arr" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3.5 10.5l7-7M4.5 3.5h6v6"/></svg><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3.5 10.5l7-7M4.5 3.5h6v6"/></svg></span></span>
-              </div>
-            </a>
-            <div class="proj__more">
-              <p data-i18n="proj.bookinsteps.desc">A booking system for barbers, salons and other service businesses. Customers book online at any time of day: they choose a service, a date and a time, add their details and they are booked. The business manages all of its appointments in one place.</p>
-              <dl class="proj__meta">
-                <div><dt data-i18n="proj.stack">Built with</dt><dd>Vercel <!-- TODO Shakeel: add the technologies you actually used. --></dd></div>
-                <div><dt data-i18n="proj.live">Live site</dt><dd><a class="link" href="https://bookinsteps.vercel.app/" target="_blank" rel="noopener">bookinsteps.vercel.app</a></dd></div>
-              </dl>
-            </div>
-          </article>
-        </div>
+        <!-- Rendered from js/projects.js (every project). -->
+        <div class="pj-grid pj-grid--index" data-projects="all"></div>
       </div>
     </section>
 
     <section class="section" aria-labelledby="next-title">
       <div class="wrap split">
         <div>
-          <p class="label"><span>02 / </span><span data-i18n="work.next.title">Next</span></p>
+          <p class="label"><span>01 / </span><span data-i18n="work.next.title">Next</span></p>
         </div>
         <div class="prose" data-reveal>
           <p data-i18n-html="work.next.text">I keep adding to this page as I finish new things. If you want to know what I am working on at the moment, the <a class="link link--accent" href="index.html">home page</p>
@@ -222,7 +135,7 @@
     <!-- CONTACT -->
     <section class="closer" id="contact" aria-labelledby="closer-title">
       <div class="wrap">
-        <p class="label"><span>03 / </span><span data-i18n="contact.title">Get in touch</span></p>
+        <p class="label"><span>02 / </span><span data-i18n="contact.title">Get in touch</span></p>
         <div class="closer__grid">
           <div class="closer__head"><h2 class="closer__title" id="closer-title" data-closer><span class="line"><span data-i18n="closer.l1">Let’s build</span></span><span class="line line--accent"><span data-i18n="closer.l2">something.</span></span></h2></div>
           <div class="closer__side" data-reveal>
@@ -259,6 +172,7 @@
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="js/projects.js" defer></script>
   <script src="js/main.js" defer></script>
   <script src="js/motion.js" defer></script>
 </body>
