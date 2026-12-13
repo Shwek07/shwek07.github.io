@@ -184,8 +184,20 @@
 
   /* Pause every looping animation while the tab is hidden. */
   function setUpVisibilityPause() {
+    /* The blob's shape morph is SVG <animate>, which CSS cannot pause. */
+    var blobs = Array.prototype.slice.call(document.querySelectorAll('.hero__blob'));
+    function syncBlobs() {
+      var stop = document.hidden || motionQuery.matches;
+      blobs.forEach(function (svg) {
+        if (!svg.pauseAnimations) return;
+        if (stop) svg.pauseAnimations(); else svg.unpauseAnimations();
+      });
+    }
+    syncBlobs();
+    if (motionQuery.addEventListener) motionQuery.addEventListener('change', syncBlobs);
     document.addEventListener('visibilitychange', function () {
       document.body.classList.toggle('paused', document.hidden);
+      syncBlobs();
     });
   }
 

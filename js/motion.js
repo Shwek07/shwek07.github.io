@@ -52,6 +52,8 @@
     var figure = $('[data-hero-figure]', hero);
     var blobWrap = $('[data-blob]', hero);
     var blob = $('.hero__blob', hero);
+    var blobLine = $('.hero__blob-line', hero);
+    var blobDots = $('.hero__blob-dots', hero);
     var img = $('.hero__img', hero);
     var word = $('.hero__word', hero);
     var textBits = $$('.hero__intro > *, .hero__aside', hero);
@@ -63,6 +65,8 @@
     gsap.set(letters, { y: 0, yPercent: 115 });
     gsap.set(figure, { autoAlpha: 0, y: 28 });
     gsap.set(blobWrap, { scale: 0.92, transformOrigin: '50% 100%' });
+    if (blobLine) gsap.set(blobLine, { strokeDasharray: 1, strokeDashoffset: 1 });
+    gsap.set(blobDots, { autoAlpha: 0 });
     gsap.set(textBits, { autoAlpha: 0, y: 20 });
     gsap.set(meta, { autoAlpha: 0 });
     release();
@@ -72,6 +76,8 @@
       .to(letters, { yPercent: 0, duration: 0.8, stagger: 0.06, ease: 'power4.out' }, 0.05)
       .to(figure, { autoAlpha: 1, y: 0, duration: 0.8 }, 0.3)
       .to(blobWrap, { scale: 1, duration: 0.9 }, 0.3)
+      .to(blobLine, { strokeDashoffset: 0, duration: 1.8, ease: 'power2.inOut' }, 0.55)
+      .to(blobDots, { autoAlpha: 1, duration: 1.2, stagger: 0.2, ease: 'power1.out' }, 0.9)
       .to(textBits, { autoAlpha: 1, y: 0, duration: REVEAL, stagger: STAGGER }, 0.5);
 
     var mm = gsap.matchMedia();

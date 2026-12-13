@@ -396,10 +396,28 @@ main:focus { outline: none; }
    the shoulders, grounded on the same baseline as the portrait. */
 .hero__blob-wrap {
   position: absolute; z-index: 0;
-  left: 4%; right: 4%; top: 8%; bottom: 1.2%;
+  left: -5%; right: -5%; top: 6%; bottom: 1.2%;
+  --c1: #E83C43; --c2: #BE2029; --c3: #A31720; --c4: #780F18;
+  --dots-in: rgba(255, 255, 255, 0.2); --dots-out: rgba(190, 32, 41, 0.38);
+}
+[data-theme="dark"] .hero__blob-wrap {
+  --c1: #EE4A50; --c2: #CB232D; --c3: #A31720; --c4: #6E0D15;
+  --dots-in: rgba(255, 255, 255, 0.16); --dots-out: rgba(240, 68, 68, 0.34);
 }
 .hero__blob { width: 100%; height: 100%; overflow: visible; }
-.hero__blob path { fill: var(--accent); transition: fill 0.3s var(--ease); }
+.bs--1 { stop-color: var(--c1); } .bs--2 { stop-color: var(--c2); }
+.bs--3 { stop-color: var(--c3); } .bs--4 { stop-color: var(--c4); }
+.hero__blob-back {
+  fill: url(#blobBack);
+  /* Cut-out against the PORTFOLIO letters: a page-coloured stroke painted
+     under the fill, so only its outer half (about 4px) shows. */
+  stroke: var(--bg); stroke-width: 8px; paint-order: stroke fill;
+  vector-effect: non-scaling-stroke; stroke-linejoin: round;
+}
+@media (max-width: 47.99rem) { .hero__blob-back { stroke-width: 6px; } }
+.hero__blob-front { fill: url(#blobFront); }
+.hero__blob-line { fill: none; stroke: var(--c2); stroke-width: 1.5px; vector-effect: non-scaling-stroke; stroke-linecap: round; opacity: 0.8; }
+.dot-in { fill: var(--dots-in); } .dot-out { fill: var(--dots-out); }
 .hero__blob-morph {
   transform-box: fill-box; transform-origin: 50% 100%;
   animation: blob 18s var(--ease-io) infinite alternate;
