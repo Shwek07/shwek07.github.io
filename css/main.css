@@ -207,7 +207,8 @@ main:focus { outline: none; }
   height: 1px; background: var(--line);
   max-width: calc(var(--maxw) - 2 * var(--pad)); margin-inline: auto;
 }
-.hdr.is-hidden { transform: translateY(-100%); }
+/* Hide-on-scroll is desktop only: on phones and tablets the bar stays pinned. */
+@media (min-width: 56rem) { .hdr.is-hidden { transform: translateY(-100%); } }
 .hdr__in { height: 100%; display: flex; align-items: center; gap: 24px; }
 
 .brand {
@@ -262,15 +263,24 @@ main:focus { outline: none; }
 }
 .theme-switch__knob {
   position: absolute; top: 6px; left: 6px; width: 18px; height: 18px; border-radius: 50%;
-  background: var(--accent);
-  transition: transform 0.55s var(--ease), border-radius 0.55s var(--ease);
+  /* The disc is an inset shadow so it can morph into the crescent below. */
+  box-shadow: inset 0 0 0 9px var(--accent);
+  transition: transform 0.8s var(--ease), box-shadow 0.8s var(--ease);
 }
-/* Dark: knob slides right and becomes a crescent via an inner shadow. */
+/* Sun rays: a short ring of dashes that spins away in dark mode. */
+.theme-switch__knob::before {
+  content: ""; position: absolute; inset: -4px; border-radius: 50%;
+  background: repeating-conic-gradient(var(--accent) 0 12deg, transparent 12deg 45deg);
+  -webkit-mask: radial-gradient(circle, transparent 10.5px, #000 11px);
+          mask: radial-gradient(circle, transparent 10.5px, #000 11px);
+  transition: transform 0.8s var(--ease), opacity 0.45s var(--ease);
+}
+/* Dark: knob slides right, the disc eases into a crescent, the rays spin out. */
 [data-theme="dark"] .theme-switch__knob {
-  transform: translateX(14px);
-  background: transparent;
+  transform: translateX(14px) rotate(-25deg);
   box-shadow: inset -6px -2px 0 0 var(--accent);
 }
+[data-theme="dark"] .theme-switch__knob::before { transform: rotate(120deg) scale(0.5); opacity: 0; }
 @media (hover: hover) { .theme-switch:hover .theme-switch__track { box-shadow: inset 0 0 0 1px var(--muted); } }
 
 .menu-btn {
@@ -962,6 +972,29 @@ html:not(.motion-on) .ticker__group { padding-left: var(--pad); }
 .motion-pending .hero__aside,
 .motion-pending .hero__meta,
 .motion-pending [data-reveal] { opacity: 0; }
+
+/* Theme switch: eclipse reveal (driven by js/theme.js).
+   While it runs, page transitions are paused (except the toggle's own), so the
+   incoming theme is revealed already settled instead of fading inside the
+   circle. The browser's default cross-fade is replaced by the clip below. */
+.theme-vt *:not(.theme-switch__knob),
+.theme-vt *:not(.theme-switch__knob)::before,
+.theme-vt *::after { transition: none !important; }
+.theme-vt::view-transition-old(root),
+.theme-vt::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
+/* The old page gets a hole 1.5px wider than the new circle, so a hairline of
+   the group's accent background traces the edge of the eclipse. */
+.theme-eclipse::view-transition-new(root) {
+  clip-path: circle(var(--eclipse-r) at var(--eclipse-x) var(--eclipse-y));
+}
+.theme-eclipse::view-transition-old(root) {
+  -webkit-mask: radial-gradient(circle at var(--eclipse-x) var(--eclipse-y), transparent calc(var(--eclipse-r) + 1.5px), #000 calc(var(--eclipse-r) + 2px));
+          mask: radial-gradient(circle at var(--eclipse-x) var(--eclipse-y), transparent calc(var(--eclipse-r) + 1.5px), #000 calc(var(--eclipse-r) + 2px));
+}
+/* Browsers without view transitions: a short, even colour cross-fade. */
+.theme-fade, .theme-fade *, .theme-fade *::before {
+  transition: background-color 0.45s var(--ease), color 0.45s var(--ease), border-color 0.45s var(--ease), box-shadow 0.8s var(--ease), transform 0.8s var(--ease), opacity 0.45s var(--ease) !important;
+}
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: 0.01ms !important; animation: none !important; }
