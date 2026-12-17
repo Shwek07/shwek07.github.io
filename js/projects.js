@@ -85,7 +85,7 @@
     },
     {
       id: 'elektrio', name: 'Elektrio', featured: true, group: 'websites',
-      url: 'https://electro.excalevo.com/nl', host: 'electro.excalevo.com',
+      url: 'https://excalevo-demo.vercel.app/', host: 'excalevo-demo.vercel.app',
       stage: '#1B2A3D', ink: '#F4F6F9',
       stack: ['Next.js', 'React', 'Vercel'],
       en: {
