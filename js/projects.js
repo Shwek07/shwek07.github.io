@@ -162,6 +162,22 @@
         kind: 'Bandenservice, met een band die je zelf laat draaien.',
         desc: 'Een website voor een bandenservice: banden monteren en vervangen, wielbalancering en bandencontrole. Bovenaan staat een interactieve 360°-band die je zelf kunt laten draaien, en het contactformulier stelt een bezoekaanvraag samen die via WhatsApp wordt verstuurd. Beschikbaar in het Nederlands en Engels, met een licht en een donker thema.'
       }
+    },
+    {
+      id: 'freshbbq', name: 'Fresh BBQ', group: 'websites',
+      url: 'https://freshbbq.vercel.app/', host: 'freshbbq.vercel.app',
+      stage: '#12100F', ink: '#F5EFE7',
+      stack: ['HTML', 'CSS', 'JavaScript', 'Vercel'],
+      en: {
+        cat: 'Restaurant / Bar & Grill',
+        kind: 'One BBQ, two locations in Paramaribo.',
+        desc: 'A website for a bar & grill with two locations in Paramaribo. The homepage lets visitors choose between Zuid and Noord, and each location has its own page with a filterable, searchable menu, a weekly special, opening hours with a map, reviews, a gallery and an FAQ. Available in English and Dutch, with a light and a dark theme.'
+      },
+      nl: {
+        cat: 'Restaurant / Bar & Grill',
+        kind: 'Eén BBQ, twee locaties in Paramaribo.',
+        desc: 'Een website voor een bar & grill met twee locaties in Paramaribo. Op de homepage kiezen bezoekers tussen Zuid en Noord, en elke locatie heeft een eigen pagina met een menu dat je kunt filteren en doorzoeken, een weekspecial, openingstijden met een kaart, reviews, een galerij en een FAQ. Beschikbaar in het Engels en Nederlands, met een licht en een donker thema.'
+      }
     }
   ];
 
