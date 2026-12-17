@@ -116,6 +116,70 @@
       }
     },
     {
+      id: 'burgerking', name: 'Burger King Suriname', group: 'websites',
+      url: 'https://burgerkingsuriname.vercel.app/', host: 'burgerkingsuriname.vercel.app',
+      stage: '#2B130A', ink: '#F8F1E5',
+      stack: ['Next.js', 'React', 'Vercel'],
+      en: {
+        cat: 'Fast food / Concept',
+        kind: 'Flame-grilled favourites, close to home in Paramaribo.',
+        desc: 'A concept website for the two Burger King restaurants in Paramaribo. Visitors can browse value menu deals and a menu of 38 products by category, with search and product details. Each location has its address, phone number, opening hours and a route link, and a section explains how ordering works per restaurant. Available in Dutch, English and Spanish, with a light and a dark theme.'
+      },
+      nl: {
+        cat: 'Fastfood / Concept',
+        kind: 'Vlamgegrilde favorieten, gewoon in Paramaribo.',
+        desc: 'Een conceptwebsite voor de twee Burger King-restaurants in Paramaribo. Bezoekers bekijken Value Menu-deals en een menu van 38 producten per categorie, met zoeken en productdetails. Per locatie staan adres, telefoonnummer, openingstijden en een routelink, en een sectie legt uit hoe bestellen per restaurant werkt. Beschikbaar in het Nederlands, Engels en Spaans, met een licht en een donker thema.'
+      }
+    },
+    {
+      id: 'wollys', name: 'Wolly\'s', group: 'websites',
+      url: 'https://wollys.vercel.app/', host: 'wollys.vercel.app',
+      stage: '#0F0C0A', ink: '#F7F0E6',
+      stack: ['HTML', 'CSS', 'JavaScript', 'Vercel'],
+      en: {
+        cat: 'Restaurant / Burgers',
+        kind: 'The Wolly Burger, since 1980.',
+        desc: 'A website for Wolly\'s, the Paramaribo burger chain known for the Wolly Burger since 1980. A branded intro plays on the first visit, the menu can be searched and filtered by category, and an interactive section lets visitors build the Wolly Burger layer by layer by holding a button. The three locations show whether they are open right now, alongside a gallery and an FAQ. Available in Dutch, English and Spanish, with a light and a dark theme.'
+      },
+      nl: {
+        cat: 'Restaurant / Burgers',
+        kind: 'De Wolly Burger, sinds 1980.',
+        desc: 'Een website voor Wolly\'s, de burgerketen uit Paramaribo die sinds 1980 bekend is om de Wolly Burger. Bij het eerste bezoek speelt een intro in de huisstijl, het menu is te doorzoeken en per categorie te filteren, en in een interactieve sectie bouw je de Wolly Burger laag voor laag op door een knop ingedrukt te houden. Bij de drie locaties zie je of ze nu open zijn, met daarnaast een galerij en een FAQ. Beschikbaar in het Nederlands, Engels en Spaans, met een licht en een donker thema.'
+      }
+    },
+    {
+      id: 'freshbbq', name: 'Fresh BBQ', group: 'websites',
+      url: 'https://freshbbq.vercel.app/', host: 'freshbbq.vercel.app',
+      stage: '#12100F', ink: '#F5EFE7',
+      stack: ['HTML', 'CSS', 'JavaScript', 'Vercel'],
+      en: {
+        cat: 'Restaurant / Bar & Grill',
+        kind: 'One BBQ, two locations in Paramaribo.',
+        desc: 'A website for a bar & grill with two locations in Paramaribo. The homepage lets visitors choose between Zuid and Noord, and each location has its own page with a filterable, searchable menu, a weekly special, opening hours with a map, reviews, a gallery and an FAQ. Available in English and Dutch, with a light and a dark theme.'
+      },
+      nl: {
+        cat: 'Restaurant / Bar & Grill',
+        kind: 'Eén BBQ, twee locaties in Paramaribo.',
+        desc: 'Een website voor een bar & grill met twee locaties in Paramaribo. Op de homepage kiezen bezoekers tussen Zuid en Noord, en elke locatie heeft een eigen pagina met een menu dat je kunt filteren en doorzoeken, een weekspecial, openingstijden met een kaart, reviews, een galerij en een FAQ. Beschikbaar in het Engels en Nederlands, met een licht en een donker thema.'
+      }
+    },
+    {
+      id: 'nvsoma', name: 'NV Soma Apotheek', group: 'websites',
+      url: 'https://nvsoma.vercel.app/', host: 'nvsoma.vercel.app',
+      stage: '#E6F2EA', ink: '#14251D',
+      stack: ['HTML', 'CSS', 'JavaScript', 'Vercel'],
+      en: {
+        cat: 'Healthcare / Pharmacy',
+        kind: 'Pharmacy care with a personal touch.',
+        desc: 'A website for a pharmacy with three locations in Paramaribo and Wanica. It presents the prescription service, health consultations and personal care, and each location has its opening hours with buttons to call, send a WhatsApp message or get directions. An FAQ covers prescriptions, accepted insurers, home delivery and medication advice. Available in Dutch, English and Spanish, with a light and a dark theme.'
+      },
+      nl: {
+        cat: 'Zorg / Apotheek',
+        kind: 'Apotheekzorg met persoonlijke aandacht.',
+        desc: 'Een website voor een apotheek met drie locaties in Paramaribo en Wanica. De site laat de receptservice, gezondheidsconsulten en persoonlijke zorg zien, en elke locatie heeft openingstijden met knoppen om te bellen, te WhatsAppen of de route te openen. Een FAQ beantwoordt vragen over recepten, geaccepteerde verzekeraars, thuisbezorging en medicatieadvies. Beschikbaar in het Nederlands, Engels en Spaans, met een licht en een donker thema.'
+      }
+    },
+    {
       id: 'mohanlal', name: 'Mohanlal Vis', group: 'websites',
       url: 'https://mohanlal-vis.vercel.app/nl', host: 'mohanlal-vis.vercel.app',
       stage: '#0C2E45', ink: '#F2F7FA',
@@ -161,22 +225,6 @@
         cat: 'Automotive / Dienstverlening',
         kind: 'Bandenservice, met een band die je zelf laat draaien.',
         desc: 'Een website voor een bandenservice: banden monteren en vervangen, wielbalancering en bandencontrole. Bovenaan staat een interactieve 360°-band die je zelf kunt laten draaien, en het contactformulier stelt een bezoekaanvraag samen die via WhatsApp wordt verstuurd. Beschikbaar in het Nederlands en Engels, met een licht en een donker thema.'
-      }
-    },
-    {
-      id: 'freshbbq', name: 'Fresh BBQ', group: 'websites',
-      url: 'https://freshbbq.vercel.app/', host: 'freshbbq.vercel.app',
-      stage: '#12100F', ink: '#F5EFE7',
-      stack: ['HTML', 'CSS', 'JavaScript', 'Vercel'],
-      en: {
-        cat: 'Restaurant / Bar & Grill',
-        kind: 'One BBQ, two locations in Paramaribo.',
-        desc: 'A website for a bar & grill with two locations in Paramaribo. The homepage lets visitors choose between Zuid and Noord, and each location has its own page with a filterable, searchable menu, a weekly special, opening hours with a map, reviews, a gallery and an FAQ. Available in English and Dutch, with a light and a dark theme.'
-      },
-      nl: {
-        cat: 'Restaurant / Bar & Grill',
-        kind: 'Eén BBQ, twee locaties in Paramaribo.',
-        desc: 'Een website voor een bar & grill met twee locaties in Paramaribo. Op de homepage kiezen bezoekers tussen Zuid en Noord, en elke locatie heeft een eigen pagina met een menu dat je kunt filteren en doorzoeken, een weekspecial, openingstijden met een kaart, reviews, een galerij en een FAQ. Beschikbaar in het Engels en Nederlands, met een licht en een donker thema.'
       }
     }
   ];
