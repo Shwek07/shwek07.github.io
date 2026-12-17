@@ -84,6 +84,22 @@
       }
     },
     {
+      id: 'olliano', name: 'Olliano', featured: true, group: 'websites',
+      url: 'https://olliano.vercel.app/nl', host: 'olliano.vercel.app',
+      stage: '#13241A', ink: '#F4F2EC',
+      stack: ['Next.js', 'React', 'Vercel'],
+      en: {
+        cat: 'Outdoor maintenance / Services',
+        kind: 'From overgrown to perfect.',
+        desc: 'A website for a lawn care and outdoor maintenance company in Suriname: mowing, clearing overgrown land, weeding and pressure cleaning of fences, facades, terraces and roofs. A before-and-after slider shows the difference on a lawn, a terrace and a roof, and a project gallery shows real jobs. The quote form puts together a request that is sent through WhatsApp. Available in Dutch and English.'
+      },
+      nl: {
+        cat: 'Buitenonderhoud / Dienstverlening',
+        kind: 'Van wildgroei naar perfectie.',
+        desc: 'Een website voor een bedrijf in grasbeheer en buitenonderhoud in Suriname: maaien, overwoekerde terreinen vrijmaken, onkruid verwijderen en schuttingen, gevels, terrassen en daken hogedrukreinigen. Een voor-en-na-slider laat het verschil zien bij een grasveld, een terras en een dak, en een projectgalerij toont echte klussen. Het offerteformulier stelt een aanvraag samen die via WhatsApp wordt verstuurd. Beschikbaar in het Nederlands en Engels.'
+      }
+    },
+    {
       id: 'asstream', name: 'AS Stream', featured: true, group: 'platforms',
       url: 'https://www.as-stream.com/', host: 'as-stream.com',
       stage: '#1D1233', ink: '#EEEBF6',
