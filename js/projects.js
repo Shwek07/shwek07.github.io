@@ -36,54 +36,6 @@
       }
     },
     {
-      id: 'mohanlal', name: 'Mohanlal Vis', featured: true, group: 'websites',
-      url: 'https://mohanlal-vis.vercel.app/nl', host: 'mohanlal-vis.vercel.app',
-      stage: '#0C2E45', ink: '#F2F7FA',
-      stack: ['Next.js', 'React', 'Vercel'],
-      en: {
-        cat: 'Food / Local business',
-        kind: 'Fresh and smoked fish from Paramaribo.',
-        desc: 'A website for a fish processing company and smokehouse in Paramaribo. It presents the range, from whole fish and steaks to fillets and salted and smoked fish, shows how the fish is processed, introduces the three businesses at the same address and has a photo gallery. Customers ask about today’s catch via WhatsApp.'
-      },
-      nl: {
-        cat: 'Voeding / Lokaal bedrijf',
-        kind: 'Verse en gerookte vis uit Paramaribo.',
-        desc: 'Een website voor een visverwerker en rokerij in Paramaribo. De site toont het assortiment, van hele vis en steaks tot filets en gezouten en gerookte vis, laat zien hoe de vis wordt verwerkt, stelt de drie bedrijven op hetzelfde adres voor en heeft een fotogalerij. Klanten vragen via WhatsApp wat er vandaag binnen is.'
-      }
-    },
-    {
-      id: 'tireshop', name: 'Tireshop', featured: true, group: 'websites',
-      url: 'https://shakeel-tireshop.vercel.app/nl', host: 'shakeel-tireshop.vercel.app',
-      stage: '#E3E7F4', ink: '#0B1033', stageDark: '#121937', inkDark: '#EEF1FB',
-      stack: ['Next.js', 'React', 'Vercel'],
-      en: {
-        cat: 'Automotive / Service',
-        kind: 'A tyre service, with a tyre you can spin.',
-        desc: 'A website for a tyre service: fitting and replacing tyres, wheel balancing and tyre checks. The opening section has an interactive 360° tyre you can spin, and the contact form puts together a visit request that is sent through WhatsApp. Available in Dutch and English, with a light and a dark theme.'
-      },
-      nl: {
-        cat: 'Automotive / Dienstverlening',
-        kind: 'Bandenservice, met een band die je zelf laat draaien.',
-        desc: 'Een website voor een bandenservice: banden monteren en vervangen, wielbalancering en bandencontrole. Bovenaan staat een interactieve 360°-band die je zelf kunt laten draaien, en het contactformulier stelt een bezoekaanvraag samen die via WhatsApp wordt verstuurd. Beschikbaar in het Nederlands en Engels, met een licht en een donker thema.'
-      }
-    },
-    {
-      id: 'asstream', name: 'AS Stream', featured: true, group: 'platforms',
-      url: 'https://www.as-stream.com/', host: 'as-stream.com',
-      stage: '#1D1233', ink: '#EEEBF6',
-      stack: ['Next.js', 'React', 'Vercel'],
-      en: {
-        cat: 'E-commerce / Ordering platform',
-        kind: 'Netflix subscriptions in Suriname, paid locally.',
-        desc: 'An ordering platform for an independent reseller of Netflix subscriptions in Suriname. Customers pick a period from one to twelve months with prices in SRD, confirm the order with a six-digit code sent by email, pay by bank transfer or in cash and can track their order afterwards. Questions are answered in an FAQ and through WhatsApp.'
-      },
-      nl: {
-        cat: 'E-commerce / Bestelplatform',
-        kind: 'Netflix-abonnementen in Suriname, lokaal betaald.',
-        desc: 'Een bestelplatform voor een onafhankelijke wederverkoper van Netflix-abonnementen in Suriname. Klanten kiezen een periode van één tot twaalf maanden met prijzen in SRD, bevestigen hun bestelling met een zescijferige code per e-mail, betalen per overschrijving of contant en kunnen hun bestelling daarna volgen. Vragen worden beantwoord in een FAQ en via WhatsApp.'
-      }
-    },
-    {
       id: 'elektrio', name: 'Elektrio', featured: true, group: 'websites',
       url: 'https://excalevo-demo.vercel.app/', host: 'excalevo-demo.vercel.app',
       stage: '#1B2A3D', ink: '#F4F6F9',
@@ -116,6 +68,38 @@
       }
     },
     {
+      id: 'bookinsteps', name: 'BookInSteps', featured: true, group: 'platforms',
+      url: 'https://bookinsteps.vercel.app/', host: 'bookinsteps.vercel.app',
+      stage: '#2A1F5C', ink: '#F1EEFF',
+      stack: ['Vercel'], /* TODO Shakeel: add the technologies you actually used. */
+      en: {
+        cat: 'Booking / Web app',
+        kind: 'A booking in four steps, not five phone calls.',
+        desc: 'A booking system for barbers, salons and other service businesses. Customers book online at any time of day: they choose a service, a date and a time, add their details and they are booked. The business manages all of its appointments in one place.'
+      },
+      nl: {
+        cat: 'Boeken / Webapp',
+        kind: 'Boeken in vier stappen, niet in vijf telefoontjes.',
+        desc: 'Een boekingssysteem voor kappers, salons en andere dienstverleners. Klanten boeken op elk moment van de dag online: ze kiezen een dienst, een datum en een tijd, vullen hun gegevens in en de afspraak staat. De zaak beheert al haar afspraken op één plek.'
+      }
+    },
+    {
+      id: 'asstream', name: 'AS Stream', featured: true, group: 'platforms',
+      url: 'https://www.as-stream.com/', host: 'as-stream.com',
+      stage: '#1D1233', ink: '#EEEBF6',
+      stack: ['Next.js', 'React', 'Vercel'],
+      en: {
+        cat: 'E-commerce / Ordering platform',
+        kind: 'Netflix subscriptions in Suriname, paid locally.',
+        desc: 'An ordering platform for an independent reseller of Netflix subscriptions in Suriname. Customers pick a period from one to twelve months with prices in SRD, confirm the order with a six-digit code sent by email, pay by bank transfer or in cash and can track their order afterwards. Questions are answered in an FAQ and through WhatsApp.'
+      },
+      nl: {
+        cat: 'E-commerce / Bestelplatform',
+        kind: 'Netflix-abonnementen in Suriname, lokaal betaald.',
+        desc: 'Een bestelplatform voor een onafhankelijke wederverkoper van Netflix-abonnementen in Suriname. Klanten kiezen een periode van één tot twaalf maanden met prijzen in SRD, bevestigen hun bestelling met een zescijferige code per e-mail, betalen per overschrijving of contant en kunnen hun bestelling daarna volgen. Vragen worden beantwoord in een FAQ en via WhatsApp.'
+      }
+    },
+    {
       id: 'excalevo', name: 'Excalevo', group: 'websites',
       url: 'https://www.excalevo.com/', host: 'excalevo.com',
       stage: '#EFE6DA', ink: '#14213D', stageDark: '#1E1913', inkDark: '#F6EFE6',
@@ -129,6 +113,22 @@
         cat: 'Digitale studio / Bedrijfswebsite',
         kind: 'Websites, software en automatisering voor bedrijven.',
         desc: 'De website van Excalevo, dat websites, software en automatiseringen voor bedrijven ontwerpt, bouwt en onderhoudt. De site behandelt de diensten en het proces van het eerste gesprek tot de lancering, met een interactieve voor-en-na-slider, pakketten en prijzen, en een contactformulier om een projectaanvraag te starten.'
+      }
+    },
+    {
+      id: 'mohanlal', name: 'Mohanlal Vis', group: 'websites',
+      url: 'https://mohanlal-vis.vercel.app/nl', host: 'mohanlal-vis.vercel.app',
+      stage: '#0C2E45', ink: '#F2F7FA',
+      stack: ['Next.js', 'React', 'Vercel'],
+      en: {
+        cat: 'Food / Local business',
+        kind: 'Fresh and smoked fish from Paramaribo.',
+        desc: 'A website for a fish processing company and smokehouse in Paramaribo. It presents the range, from whole fish and steaks to fillets and salted and smoked fish, shows how the fish is processed, introduces the three businesses at the same address and has a photo gallery. Customers ask about today’s catch via WhatsApp.'
+      },
+      nl: {
+        cat: 'Voeding / Lokaal bedrijf',
+        kind: 'Verse en gerookte vis uit Paramaribo.',
+        desc: 'Een website voor een visverwerker en rokerij in Paramaribo. De site toont het assortiment, van hele vis en steaks tot filets en gezouten en gerookte vis, laat zien hoe de vis wordt verwerkt, stelt de drie bedrijven op hetzelfde adres voor en heeft een fotogalerij. Klanten vragen via WhatsApp wat er vandaag binnen is.'
       }
     },
     {
@@ -148,19 +148,19 @@
       }
     },
     {
-      id: 'bookinsteps', name: 'BookInSteps', group: 'platforms',
-      url: 'https://bookinsteps.vercel.app/', host: 'bookinsteps.vercel.app',
-      stage: '#2A1F5C', ink: '#F1EEFF',
-      stack: ['Vercel'], /* TODO Shakeel: add the technologies you actually used. */
+      id: 'tireshop', name: 'Tireshop', group: 'websites',
+      url: 'https://shakeel-tireshop.vercel.app/nl', host: 'shakeel-tireshop.vercel.app',
+      stage: '#E3E7F4', ink: '#0B1033', stageDark: '#121937', inkDark: '#EEF1FB',
+      stack: ['Next.js', 'React', 'Vercel'],
       en: {
-        cat: 'Booking / Web app',
-        kind: 'A booking in four steps, not five phone calls.',
-        desc: 'A booking system for barbers, salons and other service businesses. Customers book online at any time of day: they choose a service, a date and a time, add their details and they are booked. The business manages all of its appointments in one place.'
+        cat: 'Automotive / Service',
+        kind: 'A tyre service, with a tyre you can spin.',
+        desc: 'A website for a tyre service: fitting and replacing tyres, wheel balancing and tyre checks. The opening section has an interactive 360° tyre you can spin, and the contact form puts together a visit request that is sent through WhatsApp. Available in Dutch and English, with a light and a dark theme.'
       },
       nl: {
-        cat: 'Boeken / Webapp',
-        kind: 'Boeken in vier stappen, niet in vijf telefoontjes.',
-        desc: 'Een boekingssysteem voor kappers, salons en andere dienstverleners. Klanten boeken op elk moment van de dag online: ze kiezen een dienst, een datum en een tijd, vullen hun gegevens in en de afspraak staat. De zaak beheert al haar afspraken op één plek.'
+        cat: 'Automotive / Dienstverlening',
+        kind: 'Bandenservice, met een band die je zelf laat draaien.',
+        desc: 'Een website voor een bandenservice: banden monteren en vervangen, wielbalancering en bandencontrole. Bovenaan staat een interactieve 360°-band die je zelf kunt laten draaien, en het contactformulier stelt een bezoekaanvraag samen die via WhatsApp wordt verstuurd. Beschikbaar in het Nederlands en Engels, met een licht en een donker thema.'
       }
     }
   ];
